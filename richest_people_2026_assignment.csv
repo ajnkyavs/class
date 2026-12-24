@@ -1,0 +1,201 @@
+billionaire_name,country,country_long,currency,city,region,political_leader,continent,military_power,leader_first_name,power_start_year,years_in_power,leader_exp,is_top_10_military,city_country,leader_tenure_group
+Elon Musk,USA,United States,USD,Austin,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Austin, United States",Short
+Larry Page,USA,United States,USD,Palo Alto,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Palo Alto, United States",Short
+Sergey Brin,USA,United States,USD,Los Altos,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Los Altos, United States",Short
+Jeff Bezos,USA,United States,USD,Miami,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Miami, United States",Short
+Mark Zuckerberg,USA,United States,USD,Palo Alto,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Palo Alto, United States",Short
+Larry Ellison,USA,United States,USD,Woodside,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Woodside, United States",Short
+Bernard Arnault & family,FRA,France,EUR,Paris,Western Europe,Emmanuel Macron (2017),Europe,6.0,Emmanuel,2017,9,Intermediate,1,"Paris, France",Medium
+Jensen Huang,USA,United States,USD,Los Altos,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Los Altos, United States",Short
+Warren Buffett,USA,United States,USD,Omaha,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Omaha, United States",Short
+Amancio Ortega,ESP,Spain,EUR,A Coruña,Southern Europe,Pedro Sánchez (2018),Europe,18.0,Pedro,2018,8,Intermediate,0,"A Coruña, Spain",Medium
+Rob Walton & family,USA,United States,USD,Bentonville,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Bentonville, United States",Short
+Jim Walton & family,USA,United States,USD,Bentonville,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Bentonville, United States",Short
+Michael Dell,USA,United States,USD,Austin,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Austin, United States",Short
+Alice Walton,USA,United States,USD,Bentonville,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Bentonville, United States",Short
+Steve Ballmer,USA,United States,USD,Hunts Point,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Hunts Point, United States",Short
+Carlos Slim Helu & family,MEX,Mexico,MXN,Mexico City,North America,Claudia Sheinbaum (2024),North America,36.0,Claudia,2024,2,Beginner,0,"Mexico City, Mexico",Short
+Changpeng Zhao,CAN,Canada,CAD,Dubai,North America,Mark Carney (2025),North America,28.0,Mark,2025,1,Beginner,0,"Dubai, Canada",Short
+Michael Bloomberg,USA,United States,USD,New York,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"New York, United States",Short
+Bill Gates,USA,United States,USD,Seattle,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Seattle, United States",Short
+Françoise Bettencourt Meyers & family,FRA,France,EUR,Paris,Western Europe,Emmanuel Macron (2017),Europe,6.0,Emmanuel,2017,9,Intermediate,1,"Paris, France",Medium
+Mukesh Ambani,IND,India,INR,Mumbai,South Asia,Narendra Modi (2014),Asia,4.0,Narendra,2014,12,Experienced,1,"Mumbai, India",Long
+Giancarlo Devasini,ITA,Italy,EUR,Lugano,Southern Europe,Giorgia Meloni (2022),Europe,10.0,Giorgia,2022,4,Beginner,1,"Lugano, Italy",Short
+Thomas Peterffy,USA,United States,USD,Palm Beach,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Palm Beach, United States",Short
+Julia Koch & family,USA,United States,USD,New York,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"New York, United States",Short
+Charles Koch & family,USA,United States,USD,Wichita,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Wichita, United States",Short
+Zhang Yiming,CHN,China,CNY,Beijing,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Beijing, China",Long
+Zhong Shanshan,CHN,China,CNY,Hangzhou,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Hangzhou, China",Long
+Jeff Yass,USA,United States,USD,Bala Cynwyd,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Bala Cynwyd, United States",Short
+Dieter Schwarz,DEU,Germany,EUR,Neckarsulm,Western Europe,Friedrich Merz (2025),Europe,12.0,Friedrich,2025,1,Beginner,0,"Neckarsulm, Germany",Short
+Germán Larrea Mota Velasco & family,MEX,Mexico,MXN,Mexico City,North America,Claudia Sheinbaum (2024),North America,36.0,Claudia,2024,2,Beginner,0,"Mexico City, Mexico",Short
+Gautam Adani,IND,India,INR,Ahmedabad,South Asia,Narendra Modi (2014),Asia,4.0,Narendra,2014,12,Experienced,1,"Ahmedabad, India",Long
+Tadashi Yanai & family,JPN,Japan,JPY,Tokyo,East Asia,Sanae Takaichi (2025),Asia,7.0,Sanae,2025,1,Beginner,1,"Tokyo, Japan",Short
+Ma Huateng,CHN,China,CNY,Shenzhen,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Shenzhen, China",Long
+Robin Zeng,CHN,China,CNY,Ningde,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Ningde, China",Long
+Iris Fontbona & family,CHL,Chile,CLP,Santiago,South America,José Antonio Kast (2026),South America,49.0,José,2026,0,Beginner,0,"Santiago, Chile",Short
+Masayoshi Son,JPN,Japan,JPY,Tokyo,East Asia,Sanae Takaichi (2025),Asia,7.0,Sanae,2025,1,Beginner,1,"Tokyo, Japan",Short
+Ken Griffin,USA,United States,USD,Miami,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Miami, United States",Short
+Jacqueline Mars,USA,United States,USD,McLean,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"McLean, United States",Short
+John Mars,USA,United States,USD,McLean,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"McLean, United States",Short
+Lukas Walton,USA,United States,USD,Bentonville,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Bentonville, United States",Short
+Giovanni Ferrero,ITA,Italy,EUR,Alba,Southern Europe,Giorgia Meloni (2022),Europe,10.0,Giorgia,2022,4,Beginner,1,"Alba, Italy",Short
+Li Ka-shing,HKG,Hong Kong,HKD,Hong Kong,East Asia,John Lee (2022),Asia,,John,2022,4,Beginner,0,"Hong Kong, Hong Kong",Short
+Mark Mateschitz,AUT,Austria,EUR,Salzburg,Central Europe,Christian Stocker (2025),Europe,67.0,Christian,2025,1,Beginner,0,"Salzburg, Austria",Short
+Gianluigi Aponte,CHE,Switzerland,CHF,Geneva,Western Europe,Guy Parmelin (2026),Europe,,Guy,2026,0,Beginner,0,"Geneva, Switzerland",Short
+Rafaela Aponte-Diamant,CHE,Switzerland,CHF,Geneva,Western Europe,Guy Parmelin (2026),Europe,,Guy,2026,0,Beginner,0,"Geneva, Switzerland",Short
+Andrea Pignataro,ITA,Italy,EUR,London,Southern Europe,Giorgia Meloni (2022),Europe,10.0,Giorgia,2022,4,Beginner,1,"London, Italy",Short
+Klaus-Michael Kuehne,DEU,Germany,EUR,Schindellegi,Western Europe,Friedrich Merz (2025),Europe,12.0,Friedrich,2025,1,Beginner,0,"Schindellegi, Germany",Short
+Thomas Frist Jr & family,USA,United States,USD,Nashville,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Nashville, United States",Short
+Alain Wertheimer,FRA,France,EUR,Paris,Western Europe,Emmanuel Macron (2017),Europe,6.0,Emmanuel,2017,9,Intermediate,1,"Paris, France",Medium
+Gerard Wertheimer,FRA,France,EUR,Paris,Western Europe,Emmanuel Macron (2017),Europe,6.0,Emmanuel,2017,9,Intermediate,1,"Paris, France",Medium
+Savitri Jindal & family,IND,India,INR,Hisar,South Asia,Narendra Modi (2014),Asia,4.0,Narendra,2014,12,Experienced,1,"Hisar, India",Long
+Stephen Schwarzman,USA,United States,USD,New York,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"New York, United States",Short
+Paolo Ardoino,ITA,Italy,EUR,Lugano,Southern Europe,Giorgia Meloni (2022),Europe,10.0,Giorgia,2022,4,Beginner,1,"Lugano, Italy",Short
+Jean-Louis van der Velde,NLD,Netherlands,EUR,Amsterdam,Western Europe,Rob Jetten (2026),Europe,34.0,Rob,2026,0,Beginner,0,"Amsterdam, Netherlands",Short
+William Ding,CHN,China,CNY,Hangzhou,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Hangzhou, China",Long
+Miriam Adelson & family,USA,United States,USD,Las Vegas,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Las Vegas, United States",Short
+Alexey Mordashov & family,RUS,Russia,RUB,Moscow,Eastern Europe,Vladimir Putin (2012),Europe,2.0,Vladimir,2012,14,Experienced,1,"Moscow, Russia",Long
+Colin Huang,CHN,China,CNY,Shanghai,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Shanghai, China",Long
+Eduardo Saverin,BRA,Brazil,BRL,Singapore,South America,Luiz Inácio Lula da Silva (2023),South America,11.0,Luiz,2023,3,Beginner,0,"Singapore, Brazil",Short
+Eric Schmidt,USA,United States,USD,Atherton,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Atherton, United States",Short
+Idan Ofer,ISR,Israel,ILS,London,Middle East,Benjamin Netanyahu (2022),Asia,15.0,Benjamin,2022,4,Beginner,0,"London, Israel",Short
+Eyal Ofer,ISR,Israel,ILS,Monaco,Middle East,Benjamin Netanyahu (2022),Asia,15.0,Benjamin,2022,4,Beginner,0,"Monaco, Israel",Short
+He Xiangjian & family,CHN,China,CNY,Foshan,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Foshan, China",Long
+Abigail Johnson,USA,United States,USD,Boston,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Boston, United States",Short
+Zheng Shuliang & family,CHN,China,CNY,Binzhou,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Binzhou, China",Long
+Marilyn Simons & family,USA,United States,USD,New York,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"New York, United States",Short
+Robert Pera,USA,United States,USD,Memphis,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Memphis, United States",Short
+Phil Knight & family,USA,United States,USD,Hillsboro,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Hillsboro, United States",Short
+Michal Strnad,CZE,Czech Republic,CZK,Prague,Central Europe,Andrej Babiš (2025),Europe,55.0,Andrej,2025,1,Beginner,0,"Prague, Czech Republic",Short
+Lakshmi Mittal,IND,India,INR,London,South Asia,Narendra Modi (2014),Asia,4.0,Narendra,2014,12,Experienced,1,"London, India",Long
+Elaine Marshall & family,USA,United States,USD,Wichita,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Wichita, United States",Short
+Shiv Nadar,IND,India,INR,Delhi,South Asia,Narendra Modi (2014),Asia,4.0,Narendra,2014,12,Experienced,1,"Delhi, India",Long
+Henry Samueli,USA,United States,USD,Newport Beach,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Newport Beach, United States",Short
+Melinda French Gates,USA,United States,USD,Seattle,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Seattle, United States",Short
+Stefan Quandt,DEU,Germany,EUR,Bad Homburg,Western Europe,Friedrich Merz (2025),Europe,12.0,Friedrich,2025,1,Beginner,0,"Bad Homburg, Germany",Short
+Reinhold Wuerth & family,DEU,Germany,EUR,Künzelsau,Western Europe,Friedrich Merz (2025),Europe,12.0,Friedrich,2025,1,Beginner,0,"Künzelsau, Germany",Short
+Lyndal Stephens Greth & family,USA,United States,USD,Midland,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Midland, United States",Short
+Len Blavatnik,USA,United States,USD,New York,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"New York, United States",Short
+Susanne Klatten,DEU,Germany,EUR,Munich,Western Europe,Friedrich Merz (2025),Europe,12.0,Friedrich,2025,1,Beginner,0,"Munich, Germany",Short
+Vladimir Potanin,RUS,Russia,RUB,Moscow,Eastern Europe,Vladimir Putin (2012),Europe,2.0,Vladimir,2012,14,Experienced,1,"Moscow, Russia",Long
+Vagit Alekperov,RUS,Russia,RUB,Moscow,Eastern Europe,Vladimir Putin (2012),Europe,2.0,Vladimir,2012,14,Experienced,1,"Moscow, Russia",Long
+François Pinault & family,FRA,France,EUR,Paris,Western Europe,Emmanuel Macron (2017),Europe,6.0,Emmanuel,2017,9,Intermediate,1,"Paris, France",Medium
+Jack Ma,CHN,China,CNY,Hangzhou,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Hangzhou, China",Long
+Prajogo Pangestu,IDN,Indonesia,IDR,Jakarta,Southeast Asia,Prabowo Subianto (2024),Asia,13.0,Prabowo,2024,2,Beginner,0,"Jakarta, Indonesia",Short
+MacKenzie Scott,USA,United States,USD,Seattle,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Seattle, United States",Short
+Aliko Dangote,NGA,Nigeria,NGN,Lagos,West Africa,Bola Tinubu (2023),Africa,33.0,Bola,2023,3,Beginner,0,"Lagos, Nigeria",Short
+Peter Thiel,USA,United States,USD,Los Angeles,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Los Angeles, United States",Short
+Emmanuel Besnier,FRA,France,EUR,Laval,Western Europe,Emmanuel Macron (2017),Europe,6.0,Emmanuel,2017,9,Intermediate,1,"Laval, France",Medium
+Leonid Mikhelson & family,RUS,Russia,RUB,Moscow,Eastern Europe,Vladimir Putin (2012),Europe,2.0,Vladimir,2012,14,Experienced,1,"Moscow, Russia",Long
+Daniel Gilbert,USA,United States,USD,Detroit,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Detroit, United States",Short
+Lei Jun,CHN,China,CNY,Beijing,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Beijing, China",Long
+Andreas von Bechtolsheim & family,DEU,Germany,EUR,Palo Alto,Western Europe,Friedrich Merz (2025),Europe,12.0,Friedrich,2025,1,Beginner,0,"Palo Alto, Germany",Short
+Pham Nhat Vuong,VNM,Vietnam,VND,Hanoi,Southeast Asia,Tô Lâm (2024),Asia,23.0,Tô,2024,2,Beginner,0,"Hanoi, Vietnam",Short
+Vicky Safra & family,GRC,Greece,EUR,Athens,Southern Europe,Kyriakos Mitsotakis (2019),Europe,30.0,Kyriakos,2019,7,Intermediate,0,"Athens, Greece",Medium
+Jay Y. Lee,KOR,South Korea,KRW,Seoul,East Asia,Lee Jae-myung (2025),Asia,5.0,Lee,2025,1,Beginner,1,"Seoul, South Korea",Short
+Cyrus Poonawalla,IND,India,INR,Pune,South Asia,Narendra Modi (2014),Asia,4.0,Narendra,2014,12,Experienced,1,"Pune, India",Long
+Rick Cohen & family,USA,United States,USD,Keene,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Keene, United States",Short
+Israel Englander,USA,United States,USD,New York,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"New York, United States",Short
+Suleiman Kerimov & family,RUS,Russia,RUB,Moscow,Eastern Europe,Vladimir Putin (2012),Europe,2.0,Vladimir,2012,14,Experienced,1,"Moscow, Russia",Long
+Dilip Shanghvi,IND,India,INR,Mumbai,South Asia,Narendra Modi (2014),Asia,4.0,Narendra,2014,12,Experienced,1,"Mumbai, India",Long
+Vladimir Lisin,RUS,Russia,RUB,Moscow,Eastern Europe,Vladimir Putin (2012),Europe,2.0,Vladimir,2012,14,Experienced,1,"Moscow, Russia",Long
+Gina Rinehart,AUS,Australia,AUD,Perth,Oceania,Anthony Albanese (2022),Oceania,17.0,Anthony,2022,4,Beginner,0,"Perth, Australia",Short
+Yu Yong,CHN,China,CNY,Shanghai,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Shanghai, China",Long
+Stuart Hoegner,CAN,Canada,CAD,Toronto,North America,Mark Carney (2025),North America,28.0,Mark,2025,1,Beginner,0,"Toronto, Canada",Short
+Huang Shilin,CHN,China,CNY,Ningde,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Ningde, China",Long
+Christy Walton,USA,United States,USD,Jackson,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Jackson, United States",Short
+Stefan Persson,SWE,Sweden,SEK,Stockholm,Northern Europe,Ulf Kristersson (2022),Europe,26.0,Ulf,2022,4,Beginner,0,"Stockholm, Sweden",Short
+Gennady Timchenko,RUS,Russia,RUB,Moscow,Eastern Europe,Vladimir Putin (2012),Europe,2.0,Vladimir,2012,14,Experienced,1,"Moscow, Russia",Long
+David Tepper,USA,United States,USD,Miami,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Miami, United States",Short
+Harry Triguboff,AUS,Australia,AUD,Sydney,Oceania,Anthony Albanese (2022),Oceania,17.0,Anthony,2022,4,Beginner,0,"Sydney, Australia",Short
+Steve Cohen,USA,United States,USD,New York,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"New York, United States",Short
+Rupert Murdoch & family,USA,United States,USD,New York,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"New York, United States",Short
+Diane Hendricks,USA,United States,USD,Beloit,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Beloit, United States",Short
+Stanley Kroenke,USA,United States,USD,Los Angeles,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Los Angeles, United States",Short
+Todd Graves,USA,United States,USD,Baton Rouge,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Baton Rouge, United States",Short
+Ernest Garcia II,USA,United States,USD,Phoenix,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Phoenix, United States",Short
+Wang Chuanfu,CHN,China,CNY,Shenzhen,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Shenzhen, China",Long
+John Fredriksen,CYP,Cyprus,EUR,London,Southern Europe,Nikos Christodoulides (2023),Europe,,Nikos,2023,3,Beginner,0,"London, Cyprus",Short
+Kumar Birla,IND,India,INR,Mumbai,South Asia,Narendra Modi (2014),Asia,4.0,Narendra,2014,12,Experienced,1,"Mumbai, India",Long
+Michael Platt,GBR,United Kingdom,GBP,London,Northern Europe,Keir Starmer (2024),Europe,8.0,Keir,2024,2,Beginner,1,"London, United Kingdom",Short
+Vinod Adani,CYP,Cyprus,EUR,Dubai,Southern Europe,Nikos Christodoulides (2023),Europe,,Nikos,2023,3,Beginner,0,"Dubai, Cyprus",Short
+Qin Yinglin,CHN,China,CNY,Nanyang,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Nanyang, China",Long
+Chen Tianshi,CHN,China,CNY,Shanghai,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Shanghai, China",Long
+Dang Yanbao,CHN,China,CNY,Yinchuan,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Yinchuan, China",Long
+Kwong Siu-hing,HKG,Hong Kong,HKD,Hong Kong,East Asia,John Lee (2022),Asia,,John,2022,4,Beginner,0,"Hong Kong, Hong Kong",Short
+Henry Nicholas III,USA,United States,USD,Newport Beach,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Newport Beach, United States",Short
+Andrey Melnichenko & family,RUS,Russia,RUB,Dubai,Eastern Europe,Vladimir Putin (2012),Europe,2.0,Vladimir,2012,14,Experienced,1,"Dubai, Russia",Long
+Andrew Forrest & family,AUS,Australia,AUD,Perth,Oceania,Anthony Albanese (2022),Oceania,17.0,Anthony,2022,4,Beginner,0,"Perth, Australia",Short
+Jerry Jones & family,USA,United States,USD,Dallas,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Dallas, United States",Short
+Takemitsu Takizaki,JPN,Japan,JPY,Osaka,East Asia,Sanae Takaichi (2025),Asia,7.0,Sanae,2025,1,Beginner,1,"Osaka, Japan",Short
+Andre Esteves,BRA,Brazil,BRL,São Paulo,South America,Luiz Inácio Lula da Silva (2023),South America,11.0,Luiz,2023,3,Beginner,0,"São Paulo, Brazil",Short
+Renata Kellnerova & family,CZE,Czech Republic,CZK,Prague,Central Europe,Andrej Babiš (2025),Europe,55.0,Andrej,2025,1,Beginner,0,"Prague, Czech Republic",Short
+Low Tuck Kwong,IDN,Indonesia,IDR,Jakarta,Southeast Asia,Prabowo Subianto (2024),Asia,13.0,Prabowo,2024,2,Beginner,0,"Jakarta, Indonesia",Short
+Nancy Walton Laurie,USA,United States,USD,Columbia,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Columbia, United States",Short
+Prince Alwaleed Bin Talal Alsaud,SAU,Saudi Arabia,SAR,Riyadh,Middle East,Mohammed bin Salman (2017),Asia,25.0,Mohammed,2017,9,Intermediate,0,"Riyadh, Saudi Arabia",Medium
+Dhanin Chearavanont,THA,Thailand,THB,Bangkok,Southeast Asia,Anutin Charnvirakul (2025),Asia,24.0,Anutin,2025,1,Beginner,0,"Bangkok, Thailand",Short
+John Doerr,USA,United States,USD,San Francisco,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"San Francisco, United States",Short
+Jorge Paulo Lemann & family,BRA,Brazil,BRL,São Paulo,South America,Luiz Inácio Lula da Silva (2023),South America,11.0,Luiz,2023,3,Beginner,0,"São Paulo, Brazil",Short
+R. Budi Hartono,IDN,Indonesia,IDR,Jakarta,Southeast Asia,Prabowo Subianto (2024),Asia,13.0,Prabowo,2024,2,Beginner,0,"Jakarta, Indonesia",Short
+Alejandro Baillères Gual & family,MEX,Mexico,MXN,Mexico City,North America,Claudia Sheinbaum (2024),North America,36.0,Claudia,2024,2,Beginner,0,"Mexico City, Mexico",Short
+Philip Anschutz,USA,United States,USD,Denver,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Denver, United States",Short
+John Menard Jr,USA,United States,USD,Eau Claire,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Eau Claire, United States",Short
+Chen Jianhua,CHN,China,CNY,Suzhou,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Suzhou, China",Long
+Donald Bren,USA,United States,USD,Newport Beach,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Newport Beach, United States",Short
+Georg Schaeffler,DEU,Germany,EUR,Herzogenaurach,Western Europe,Friedrich Merz (2025),Europe,12.0,Friedrich,2025,1,Beginner,0,"Herzogenaurach, Germany",Short
+Brett Adcock,USA,United States,USD,Miami,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Miami, United States",Short
+Karl Albrecht Jr. & family,DEU,Germany,EUR,Essen,Western Europe,Friedrich Merz (2025),Europe,12.0,Friedrich,2025,1,Beginner,0,"Essen, Germany",Short
+Beate Heister,DEU,Germany,EUR,Essen,Western Europe,Friedrich Merz (2025),Europe,12.0,Friedrich,2025,1,Beginner,0,"Essen, Germany",Short
+Michael Hartono,IDN,Indonesia,IDR,Jakarta,Southeast Asia,Prabowo Subianto (2024),Asia,13.0,Prabowo,2024,2,Beginner,0,"Jakarta, Indonesia",Short
+Nik Storonsky,GBR,United Kingdom,GBP,London,Northern Europe,Keir Starmer (2024),Europe,8.0,Keir,2024,2,Beginner,1,"London, United Kingdom",Short
+Eric Li,CHN,China,CNY,Hangzhou,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Hangzhou, China",Long
+Zhong Huijuan,CHN,China,CNY,Shanghai,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Shanghai, China",Long
+Torstein Hagen,NOR,Norway,NOK,Lausanne,Northern Europe,Jonas Gahr Støre (2021),Europe,39.0,Jonas,2021,5,Intermediate,0,"Lausanne, Norway",Medium
+James Ratcliffe,GBR,United Kingdom,GBP,Monaco,Northern Europe,Keir Starmer (2024),Europe,8.0,Keir,2024,2,Beginner,1,"Monaco, United Kingdom",Short
+Wang Ning & family,CHN,China,CNY,Beijing,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Beijing, China",Long
+Ludwig Merckle,DEU,Germany,EUR,Ulm,Western Europe,Friedrich Merz (2025),Europe,12.0,Friedrich,2025,1,Beginner,0,"Ulm, Germany",Short
+Sarath Ratanavadi,THA,Thailand,THB,Bangkok,Southeast Asia,Anutin Charnvirakul (2025),Asia,24.0,Anutin,2025,1,Beginner,0,"Bangkok, Thailand",Short
+Theo Albrecht Jr & family,DEU,Germany,EUR,Essen,Western Europe,Friedrich Merz (2025),Europe,12.0,Friedrich,2025,1,Beginner,0,"Essen, Germany",Short
+Edwin Chen,USA,United States,USD,San Francisco,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"San Francisco, United States",Short
+Charlene de Carvalho-Heineken & family,NLD,Netherlands,EUR,Amsterdam,Western Europe,Rob Jetten (2026),Europe,34.0,Rob,2026,0,Beginner,0,"Amsterdam, Netherlands",Short
+Eric Smidt,USA,United States,USD,Calabasas,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Calabasas, United States",Short
+John Collison,IRL,Ireland,EUR,Dublin,Northern Europe,Micheál Martin (2025),Europe,94.0,Micheál,2025,1,Beginner,0,"Dublin, Ireland",Short
+Patrick Collison,IRL,Ireland,EUR,Dublin,Northern Europe,Micheál Martin (2025),Europe,94.0,Micheál,2025,1,Beginner,0,"Dublin, Ireland",Short
+David Sun,USA,United States,USD,San Jose,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"San Jose, United States",Short
+John Tu,USA,United States,USD,San Jose,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"San Jose, United States",Short
+Brad Jacobs,USA,United States,USD,New York,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"New York, United States",Short
+Jan Koum,USA,United States,USD,Palo Alto,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Palo Alto, United States",Short
+Zhou Qunfei & family,HKG,Hong Kong,HKD,Hong Kong,East Asia,John Lee (2022),Asia,,John,2022,4,Beginner,0,"Hong Kong, Hong Kong",Short
+Lu Xiangyang,CHN,China,CNY,Shenzhen,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Shenzhen, China",Long
+Stephen Ross,USA,United States,USD,Miami,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Miami, United States",Short
+Arthur Dantchik,USA,United States,USD,Bala Cynwyd,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Bala Cynwyd, United States",Short
+Li Shuirong & family,CHN,China,CNY,Hangzhou,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Hangzhou, China",Long
+Anders Holch Povlsen,DNK,Denmark,DKK,Aarhus,Northern Europe,Mette Frederiksen (2019),Europe,45.0,Mette,2019,7,Intermediate,0,"Aarhus, Denmark",Medium
+Wang Wei,CHN,China,CNY,Shenzhen,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Shenzhen, China",Long
+Mikhail Fridman,RUS,Russia,RUB,London,Eastern Europe,Vladimir Putin (2012),Europe,2.0,Vladimir,2012,14,Experienced,1,"London, Russia",Long
+Enrique Razon Jr.,PHL,Philippines,PHP,Manila,Southeast Asia,Ferdinand Marcos Jr. (2022),Asia,41.0,Ferdinand,2022,4,Beginner,0,"Manila, Philippines",Short
+George Kaiser,USA,United States,USD,Tulsa,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Tulsa, United States",Short
+Charles Ergen,USA,United States,USD,Denver,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Denver, United States",Short
+Peter Mallouk,USA,United States,USD,Overland Park,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Overland Park, United States",Short
+Johann Rupert & family,ZAF,South Africa,ZAR,Cape Town,Southern Africa,Cyril Ramaphosa (2018),Africa,40.0,Cyril,2018,8,Intermediate,0,"Cape Town, South Africa",Medium
+Zhang Zhidong,CHN,China,CNY,Shenzhen,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Shenzhen, China",Long
+Harold Hamm & family,USA,United States,USD,Oklahoma City,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Oklahoma City, United States",Short
+Zou Zhinong & family,CHN,China,CNY,Suzhou,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Suzhou, China",Long
+Adam Foroughi,USA,United States,USD,Palo Alto,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Palo Alto, United States",Short
+Radhakishan Damani,IND,India,INR,Mumbai,South Asia,Narendra Modi (2014),Asia,4.0,Narendra,2014,12,Experienced,1,"Mumbai, India",Long
+Friedhelm Loh,DEU,Germany,EUR,Haiger,Western Europe,Friedrich Merz (2025),Europe,12.0,Friedrich,2025,1,Beginner,0,"Haiger, Germany",Short
+Peter Woo,HKG,Hong Kong,HKD,Hong Kong,East Asia,John Lee (2022),Asia,,John,2022,4,Beginner,0,"Hong Kong, Hong Kong",Short
+Ray Dalio,USA,United States,USD,Greenwich,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Greenwich, United States",Short
+Wang Liping & family,CHN,China,CNY,Changzhou,East Asia,Xi Jinping (2012),Asia,3.0,Xi,2012,14,Experienced,1,"Changzhou, China",Long
+Terry Gou,TWN,Taiwan,TWD,Taipei,East Asia,Lai Ching-te (2024),Asia,22.0,Lai,2024,2,Beginner,0,"Taipei, Taiwan",Short
+Donald Newhouse,USA,United States,USD,New York,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"New York, United States",Short
+Hussain Sajwani,ARE,United Arab Emirates,AED,Dubai,Middle East,Mohamed bin Zayed Al Nahyan (2022),Asia,54.0,Mohamed,2022,4,Beginner,0,"Dubai, United Arab Emirates",Short
+James Dyson,GBR,United Kingdom,GBP,Singapore,Northern Europe,Keir Starmer (2024),Europe,8.0,Keir,2024,2,Beginner,1,"Singapore, United Kingdom",Short
+Shahid Khan,USA,United States,USD,Jacksonville,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Jacksonville, United States",Short
+Antonia Ax:son Johnson & family,SWE,Sweden,SEK,Stockholm,Northern Europe,Ulf Kristersson (2022),Europe,26.0,Ulf,2022,4,Beginner,0,"Stockholm, Sweden",Short
+Jaime Gilinski Bacal,COL,Colombia,COP,Bogotá,South America,Gustavo Petro (2022),South America,43.0,Gustavo,2022,4,Beginner,0,"Bogotá, Colombia",Short
+Ann Walton Kroenke,USA,United States,USD,Los Angeles,North America,Donald Trump (2025),North America,1.0,Donald,2025,1,Beginner,1,"Los Angeles, United States",Short
+Xavier Niel & family,FRA,France,EUR,Paris,Western Europe,Emmanuel Macron (2017),Europe,6.0,Emmanuel,2017,9,Intermediate,1,"Paris, France",Medium
+Alisher Usmanov,RUS,Russia,RUB,Tashkent,Eastern Europe,Vladimir Putin (2012),Europe,2.0,Vladimir,2012,14,Experienced,1,"Tashkent, Russia",Long
+David Velez & family,COL,Colombia,COP,São Paulo,South America,Gustavo Petro (2022),South America,43.0,Gustavo,2022,4,Beginner,0,"São Paulo, Colombia",Short
